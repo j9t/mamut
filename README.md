@@ -1,6 +1,6 @@
 # Mamut Fediverse Account Status Check
 
-[![Build status](https://github.com/j9t/mamut/workflows/Tests/badge.svg)](https://github.com/j9t/mamut/actions) [![GitHub Sponsors](https://badgen.net/static/Support/Open%20Source/cyan)](https://github.com/sponsors/j9t)
+[![Test status](https://github.com/j9t/mamut/workflows/Tests/badge.svg)](https://github.com/j9t/mamut/actions) <!-- [![GitHub Sponsors](https://badgen.net/static/Support/Open%20Source/cyan)](https://github.com/sponsors/j9t) --> [![Releases limited in December—consider supporting the maintainer](https://badgen.net/static/Releases%20limited%20in%20December/Maintainer%20is%20underfunded/red)](https://github.com/sponsors/j9t)
 
 [**Mamut**](https://j9t.github.io/mamut/) (Spanish for “mammoth”) finds out what Fediverse servers publicly report about an account—active, limited, suspended, deleted, or moved—and tells you when a server won’t say. No backend: requests go directly from your browser to the servers being checked.
 
