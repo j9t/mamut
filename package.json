@@ -32,7 +32,7 @@
     "url": "git+https://github.com/j9t/mamut.git"
   },
   "scripts": {
-    "build": "vite build --base /mamut/ && html-minifier --input-dir=site/build --output-dir=site/build --preset comprehensive",
+    "build": "vite build --base /mamut/ && html-minifier --input-dir=site/build --output-dir=site/build --preset comprehensive --no-remove-attribute-quotes --no-remove-optional-tags",
     "lint": "eslint .",
     "prepare": "git config core.hooksPath .githooks || true",
     "serve": "vite",

@@ -15,8 +15,14 @@ describe('Build', () => {
   }, { timeout: 120_000 });
 
   test('Minifies the page', () => {
-    assert.ok(html.length < source.length * 0.8, `${html.length} of ${source.length} bytes`);
+    assert.ok(html.length < source.length * 0.9, `${html.length} of ${source.length} bytes`);
     assert.doesNotMatch(html, /\n\s/);
+  });
+
+  test('Keeps social markup readable for scrapers', () => {
+    assert.match(html, /<head><meta /);
+    assert.match(html, /<meta property="og:url" content="https:\/\/j9t\.github\.io\/mamut\/">/);
+    assert.match(html, /<meta property="og:image" content="https:\/\/j9t\.github\.io\/mamut\/logo\.png">/);
   });
 
   test('Keeps the Content Security Policy', () => {
