@@ -6,9 +6,9 @@
     "@alpinejs/csp": "^3.17.6",
     "@eslint/js": "^10.0.1",
     "@picocss/pico": "^2.1.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0",
-    "html-minifier": "^5.4.2",
+    "html-minifier": "^5.5.3",
     "vite": "^8.4.0"
   },
   "funding": "https://github.com/j9t/mamut?sponsor=1",
